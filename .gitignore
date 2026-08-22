@@ -1,0 +1,16 @@
+node_modules/
+crowd-frontend/node_modules/
+Backend_crowd/node_modules/
+
+__pycache__/
+*.pyc
+
+.env
+.env.local
+*.db
+*.db-journal
+Backend_crowd/instance/
+
+# stray debug/log artifacts from local dev sessions
+_*.log
+*.tmp
