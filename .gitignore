@@ -14,3 +14,4 @@ Backend_crowd/instance/
 # stray debug/log artifacts from local dev sessions
 _*.log
 *.tmp
+.claude/scheduled_tasks.lock
